@@ -48,7 +48,7 @@ services:
     # PostgreSQL 18 (current major, supported until Nov 2030). The 18+ image keeps data in
     # /var/lib/postgresql/18/docker, so the volume is mounted on /var/lib/postgresql (not .../data).
     # A volume created by the old 17.11 pin needs a dump/restore.
-    image: postgres:18.6-trixie
+    image: postgres:19.0-trixie
     environment:
       POSTGRES_DB: ${POSTGRES_DB:-honeylens}
       POSTGRES_USER: ${POSTGRES_USER:?set POSTGRES_USER in .env}
